@@ -1,0 +1,1458 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quản lý Bida 30 bàn</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="apple-mobile-web-app-title" content="Bida 30 Bàn">
+
+
+<style>
+:root {
+    --bg:#101827;
+    --panel:#1c293b;
+    --panel2:#24344a;
+    --text:#f4f7fb;
+    --muted:#9eafc4;
+    --green:#16c784;
+    --red:#ef5350;
+    --yellow:#ffbd45;
+    --blue:#4397ff;
+    --border:#34465e;
+}
+*{box-sizing:border-box}
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+}
+header{
+    background:#172438;
+    padding:15px;
+    border-bottom:1px solid var(--border);
+    position:sticky;
+    top:0;
+    z-index:10;
+}
+h1{font-size:22px;margin:0 0 10px}
+.header-info{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    color:var(--muted);
+    font-size:13px;
+}
+.container{padding:15px;max-width:1500px;margin:auto}
+.stats{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:10px;
+    margin-bottom:15px;
+}
+.stat{
+    background:var(--panel);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:13px;
+}
+.stat small{color:var(--muted)}
+.stat strong{
+    display:block;
+    font-size:23px;
+    margin-top:7px;
+}
+.table-summary-values{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:7px;font-size:12px;align-items:center}
+.table-summary-values span{white-space:nowrap}
+.today-summary{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.today-revenue{min-width:0;flex:1}
+.today-bills{min-width:78px;padding-left:12px;border-left:1px solid var(--border)}
+.today-summary .today-revenue strong{font-size:22px}
+.today-summary .today-bills strong{font-size:20px}
+.table-summary-values strong{display:inline;font-size:17px;margin:0 0 0 3px}
+.green{color:var(--green)}
+.red{color:var(--red)}
+.yellow{color:var(--yellow)}
+.blue{color:var(--blue)}
+
+.type-stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+    margin-bottom:18px;
+}
+/* Khủng long chỉ xuất hiện và đi bộ trong ô bàn đang chơi */
+.table-dino-track{height:27px;margin:5px 0 2px;position:relative;overflow:hidden;pointer-events:none}
+.table-dino-walker{position:absolute;left:0;bottom:0;font-size:23px;line-height:1;animation:tableDinoWalk 7s ease-in-out infinite alternate}
+@keyframes tableDinoWalk{0%{left:0;transform:scaleX(1)}49%{left:calc(100% - 27px);transform:scaleX(1)}50%{left:calc(100% - 27px);transform:scaleX(-1)}99%{left:0;transform:scaleX(-1)}100%{left:0;transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.table-dino-walker{animation:none;left:45%}}
+.type-box{
+    background:var(--panel);
+    border:1px solid var(--border);
+    padding:12px;
+    border-radius:10px;
+}
+.type-box h3{margin:0 0 8px;font-size:15px;color:#f4f7fb}
+.type-box p{margin:5px 0;color:#d5deea;font-size:13px}
+.stats .stat{padding:8px 10px;border-radius:9px}
+.stats .stat small{font-size:11px;line-height:1.2;display:block}
+.stats .stat strong{font-size:18px;margin-top:3px}
+/* Ô thống kê loại bàn nhấp nháy vàng nhạt chậm khi có bàn đang sử dụng */
+.type-box.has-playing{
+    animation:typeBoxSoftPulse 3.2s ease-in-out infinite;
+    border-color:#d5a900;
+}
+.type-box.has-playing h3,
+.type-box.has-playing p,
+.type-box.has-playing p strong{
+    animation:typeBoxTextPulse 3.2s ease-in-out infinite;
+}
+@keyframes typeBoxSoftPulse{
+    0%,100%{background:var(--panel);box-shadow:0 0 0 rgba(245,210,90,0)}
+    50%{background:#fff3bf;box-shadow:0 0 9px rgba(230,190,55,.28)}
+}
+@keyframes typeBoxTextPulse{
+    0%,100%{color:#f4f7fb}
+    50%{color:#0756a6}
+}
+.type-box.has-playing p{animation-name:typeBoxTextPulse}
+.type-box.has-playing h3{animation-name:typeBoxTextPulse}
+.type-box.has-playing p strong{animation-name:typeBoxTextPulse}
+@media(prefers-reduced-motion:reduce){.type-box.has-playing{animation:none;background:#fff6cf}.type-box.has-playing h3,.type-box.has-playing p,.type-box.has-playing p strong{animation:none;color:#0756a6}}
+.type-box{padding:8px 9px;border-radius:9px}
+.type-box h3{font-size:12px;margin:0 0 4px}
+.type-box p{font-size:11px;margin:2px 0}
+@media(max-width:650px){
+    .type-box{padding:7px 5px}
+    .type-box h3{font-size:10px}
+    .type-box p{font-size:10px}
+    .stats .stat strong{font-size:16px}
+}
+
+.tabs{
+    display:flex;
+    gap:8px;
+    overflow-x:auto;
+    overflow-y:hidden;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior-x:contain;
+    margin-bottom:15px;
+    padding:2px 1px 8px;
+    touch-action:pan-x;
+}
+.tab{
+    flex:0 0 auto;
+    -webkit-appearance:none;
+    appearance:none;
+    border:1px solid var(--border);
+    background:var(--panel);
+    color:white;
+    padding:11px 16px;
+    border-radius:8px;
+    cursor:pointer;
+    white-space:nowrap;
+}
+.tab.active{background:var(--blue);border-color:var(--blue)}
+
+.section{display:none;min-width:0}
+.section.active{display:block}
+/* Bảo đảm vùng nội dung không bị co hoặc tràn trên Safari iPhone */
+.container,.panel,.table-scroll{min-width:0}
+.table-scroll{-webkit-overflow-scrolling:touch}
+
+.table-grid{
+    display:grid;
+    grid-template-columns:repeat(5,minmax(0,1fr));
+    gap:12px;
+}
+.table-card{
+    background:var(--panel);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:12px;
+    min-width:0;
+}
+.table-card.playing{border-top:4px solid var(--green)}
+.table-card.paused{border-top:4px solid var(--yellow)}
+.table-card.empty{border-top:4px solid #62748a}
+.table-title{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:8px;
+}
+.table-title h3{margin:0;font-size:16px}
+.status{
+    font-size:11px;
+    padding:4px 7px;
+    border-radius:20px;
+    background:#33445b;
+}
+.status.playing{background:#145d43;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;box-sizing:border-box;min-width:78px;overflow:hidden}
+.status .table-dino-track{display:block;width:100%;height:23px;margin:0;padding:0;position:relative;overflow:hidden;box-sizing:border-box;pointer-events:none;align-self:stretch}
+.status .table-dino-walker{font-size:20px}
+.status.paused{background:#72541b}
+.duration{font-size:14px;margin:8px 0}
+.money{font-size:17px;font-weight:bold;color:var(--green)}
+.order-list{
+    font-size:12px;
+    color:#c2d0df;
+    margin:8px 0;
+    min-height:17px;
+}
+.order-list div{margin:3px 0}
+.card-buttons{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:6px;
+    margin-top:10px;
+}
+button{
+    border:0;
+    border-radius:7px;
+    padding:9px 10px;
+    cursor:pointer;
+    font-weight:bold;
+    font-size:12px;
+}
+button:active{transform:scale(.97)}
+.btn-green{background:var(--green);color:#062b1d}
+.btn-red{background:var(--red);color:white}
+.btn-yellow{background:var(--yellow);color:#332100}
+.btn-blue{background:var(--blue);color:white}
+.btn-gray{background:#40536b;color:white}
+.btn-small{padding:7px 9px}
+
+.panel{
+    background:var(--panel);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:15px;
+    margin-bottom:15px;
+}
+.panel h2{margin:0 0 15px;font-size:18px}
+input,select{
+    background:#101c2b;
+    color:white;
+    border:1px solid var(--border);
+    border-radius:7px;
+    padding:10px;
+    width:100%;
+    margin:5px 0 10px;
+}
+label{font-size:13px;color:var(--muted)}
+.form-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+}
+th,td{
+    border-bottom:1px solid var(--border);
+    padding:10px 7px;
+    text-align:left;
+}
+th{color:var(--muted)}
+.table-scroll{overflow-x:auto}
+.action-row{display:flex;gap:7px;flex-wrap:wrap}
+.hidden{display:none!important}
+
+.modal-bg{
+    position:fixed;
+    inset:0;
+    background:#000b;
+    z-index:100;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:15px;
+}
+.modal{
+    background:#1c293b;
+    border:1px solid var(--border);
+    width:100%;
+    max-width:500px;
+    max-height:90vh;
+    overflow:auto;
+    border-radius:14px;
+    padding:18px;
+}
+.modal h2{margin-top:0}
+.modal-actions{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:12px;
+}
+.close{float:right;background:#40536b;color:white}
+.total{
+    font-size:22px;
+    color:var(--green);
+    font-weight:bold;
+    margin:12px 0;
+}
+.muted{color:var(--muted)}
+@media(max-width:1000px){
+    .table-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:650px){
+    .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:8px}
+    .table-summary-values{gap:5px 8px;font-size:10px}
+    .table-summary-values strong{font-size:14px}
+    .revenue-period-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .revenue-period-stats .stat{padding:7px 5px;min-width:0}
+    .revenue-period-stats .stat small{font-size:10px}
+    .revenue-period-stats .stat strong{font-size:13px;overflow-wrap:anywhere}
+    .type-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:10px}
+    .table-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+    .container{padding:9px}
+    .table-card{padding:9px}
+    .table-title h3{font-size:14px}
+    .form-grid{grid-template-columns:1fr}
+}
+
+/* Thu gọn thẻ bàn và 3 nút thao tác nằm gọn trên một hàng */
+.table-grid{gap:8px}
+.table-card{padding:8px;border-radius:9px}
+.table-title{margin-bottom:5px;gap:4px}
+.table-title h3{font-size:14px}
+.status{font-size:10px;padding:3px 6px}
+.status.playing{min-width:66px}.status .table-dino-track{width:100%;height:18px}
+.status .table-dino-walker{font-size:16px}
+.duration{font-size:12px;margin:5px 0}
+.money{font-size:15px}
+.order-list{font-size:11px;margin:5px 0;min-height:14px}
+.order-list div{margin:2px 0}
+.card-buttons{grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;margin-top:6px}
+.card-buttons button{min-width:0;padding:6px 2px;font-size:10px;line-height:1.15;white-space:normal;overflow-wrap:anywhere}
+.card-buttons .btn-red[onclick^="payment"]{grid-column:auto!important}
+.card-buttons .payment-action{min-width:0;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-end;gap:2px}
+.card-buttons .payment-action .table-dino-track{display:block;width:100%;height:17px;margin:0;padding:0;position:relative;overflow:hidden;pointer-events:none}
+.card-buttons .payment-action .table-dino-walker{font-size:14px;line-height:1;bottom:0}
+.card-buttons:has(.payment-action){grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:6px}
+.card-buttons:has(.payment-action)>button{width:100%;min-width:0;min-height:27px;padding:5px 2px;font-size:9px;line-height:1.1;white-space:nowrap}
+.card-buttons .payment-action{width:100%;min-width:0;gap:2px}
+.card-buttons .payment-action .table-dino-track{height:17px;flex:0 0 17px}
+.order-dino-row{display:flex;align-items:center;gap:4px;min-width:0;margin:5px 0}
+.order-dino-row .order-list{flex:1;min-width:0;margin:0}
+.order-dino-row .table-dino-track{width:42px;height:17px;flex:0 0 42px;margin:0;padding:0;position:relative;overflow:hidden;pointer-events:none}
+.order-dino-row .table-dino-walker{font-size:14px;line-height:1;bottom:0}
+.card-buttons .payment-action button{width:100%;min-width:0;min-height:27px;padding:5px 2px;font-size:9px;line-height:1.1;white-space:nowrap;flex:0 0 27px}
+@media(max-width:650px){.table-grid{gap:6px}.table-card{padding:7px}.table-title h3{font-size:13px}.duration{font-size:11px}.money{font-size:14px}.status.playing{min-width:62px}.status .table-dino-track{width:100%;height:16px}}
+
+
+/* Khủng long lớn hơn, nằm cùng hàng với tiền bàn */
+.money-dino-row{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0;margin:0;min-height:26px}
+.money-dino-row .money{flex:1;min-width:0;margin:0;line-height:1.05}
+.money-dino-track{width:54px;height:30px;flex:0 0 54px;position:relative;overflow:hidden;pointer-events:none}
+.money-dino-walker{position:absolute;left:0;bottom:0;font-size:30px;line-height:1;animation:tableDinoWalk 5s ease-in-out infinite alternate}
+@media(max-width:650px){.money-dino-track{width:48px;height:27px;flex-basis:48px}.money-dino-walker{font-size:27px}}
+
+
+/* Thu gọn thêm nhẹ các thẻ bàn đang chơi và bàn trống */
+.table-grid{gap:6px}
+.table-card{padding:6px;border-radius:8px}
+.table-title{margin-bottom:4px}
+.table-title h3{font-size:13px}
+.status{font-size:9px;padding:2px 5px}
+.duration{font-size:11px;margin:4px 0}
+.money{font-size:14px}
+.order-list{font-size:10px;margin:4px 0;min-height:13px}
+.order-list div{margin:1px 0}
+.card-buttons{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:3px;margin-top:5px}
+.card-buttons button,.card-buttons:has(.payment-action)>button,.card-buttons .payment-action button{width:100%;box-sizing:border-box;padding:3px 1px;font-size:8px;line-height:1.1;min-width:0;min-height:23px;height:23px;white-space:nowrap}
+.card-buttons .payment-action{display:flex;min-width:0;width:100%;gap:0}
+.card-buttons .payment-action button{flex:1 1 auto;height:23px;min-height:23px}
+.card-button-placeholder{display:block;min-width:0;height:23px}
+@media(max-width:650px){.table-grid{gap:5px}.table-card{padding:5px}.table-title h3{font-size:12px}.duration{font-size:10px}.money{font-size:13px}.order-list{font-size:9px}.card-buttons button,.card-buttons .payment-action button{font-size:7px;padding:3px 0;height:22px;min-height:22px}.card-button-placeholder{height:22px}}
+
+
+/* Thu nhỏ thêm các ô thống kê phía trên danh sách bàn */
+.stats{gap:6px;margin-bottom:8px}
+.stats .stat{padding:6px 8px;border-radius:8px}
+.stats .stat small{font-size:10px;line-height:1.1}
+.stats .stat strong{font-size:15px;margin-top:2px;line-height:1.15}
+.today-summary{gap:6px}
+.today-bills{min-width:62px;padding-left:8px}
+.today-summary .today-revenue strong{font-size:17px}
+.today-summary .today-bills strong{font-size:16px}
+.table-summary-values{gap:4px 8px;margin-top:4px;font-size:10px}
+.table-summary-values strong{font-size:13px}
+.revenue-period-stats .stat{padding:5px 6px}
+.revenue-period-stats .stat small{font-size:9px}
+.revenue-period-stats .stat strong{font-size:12px;margin-top:2px}
+.type-stats{gap:5px;margin-bottom:8px}
+.type-box{padding:6px 7px;border-radius:8px}
+.type-box h3{font-size:11px;margin:0 0 3px}
+.type-box p{font-size:10px;margin:1px 0}
+@media(max-width:650px){
+  .stats{gap:5px;margin-bottom:6px}
+  .stats .stat{padding:5px 6px}
+  .stats .stat small{font-size:9px}
+  .stats .stat strong{font-size:13px;margin-top:2px}
+  .today-bills{min-width:54px;padding-left:6px}
+  .today-summary .today-revenue strong{font-size:15px}
+  .today-summary .today-bills strong{font-size:14px}
+  .table-summary-values{gap:3px 6px;font-size:9px;margin-top:3px}
+  .table-summary-values strong{font-size:12px}
+  .revenue-period-stats .stat{padding:4px 4px}
+  .revenue-period-stats .stat small{font-size:8px}
+  .revenue-period-stats .stat strong{font-size:11px}
+  .type-stats{gap:4px;margin-bottom:6px}
+  .type-box{padding:5px 4px}
+  .type-box h3{font-size:9px}
+  .type-box p{font-size:9px}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎱 QUẢN LÝ BIDA 30 BÀN</h1>
+    <div class="header-info">
+        <span id="clock"></span>
+        <span>•</span>
+        <span>Hệ thống quản lý offline</span>
+    </div>
+</header>
+
+<div class="container">
+
+    <div class="stats">
+        <div class="stat today-summary">
+            <div class="today-revenue">
+                <small>Doanh thu hôm nay</small>
+                <strong class="green" id="todayRevenue">0đ</strong>
+            </div>
+            <div class="today-bills">
+                <small>Số hóa đơn</small>
+                <strong id="todayBills">0</strong>
+            </div>
+        </div>
+        <div class="stat table-summary">
+            <small>Tình trạng bàn</small>
+            <div class="table-summary-values">
+                <span class="blue">▶ Đang hoạt động: <strong id="occupiedCount">0/30</strong></span>
+                <span class="green">● Bàn trống: <strong id="emptyCount">30</strong></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="stats revenue-period-stats">
+        <div class="stat">
+            <small>Doanh thu 7 ngày gần đây</small>
+            <strong class="green" id="weekRevenue">0đ</strong>
+        </div>
+        <div class="stat">
+            <small>Doanh thu tháng này</small>
+            <strong class="green" id="monthRevenue">0đ</strong>
+        </div>
+        <div class="stat">
+            <small>Doanh thu năm nay</small>
+            <strong class="green" id="yearRevenue">0đ</strong>
+        </div>
+    </div>
+
+    <div class="type-stats">
+        <div class="type-box">
+            <h3>🎱 Bida Lip</h3>
+            <p>Đang chơi: <b id="lipBusy">0</b>/10</p>
+            <p>Còn trống: <b id="lipFree">10</b></p>
+        </div>
+        <div class="type-box">
+            <h3>🎱 Bida Dù</h3>
+            <p>Đang chơi: <b id="duBusy">0</b>/10</p>
+            <p>Còn trống: <b id="duFree">10</b></p>
+        </div>
+        <div class="type-box">
+            <h3>🎱 Bida Lỗ</h3>
+            <p>Đang chơi: <b id="loBusy">0</b>/10</p>
+            <p>Còn trống: <b id="loFree">10</b></p>
+        </div>
+    </div>
+
+    <div class="tabs">
+        <button type="button" class="tab active" onclick="showSection('lip',this)">Bida Lip</button>
+        <button type="button" class="tab" onclick="showSection('du',this)">Bida Dù</button>
+        <button type="button" class="tab" onclick="showSection('lo',this)">Bida Lỗ</button>
+        <button type="button" class="tab" onclick="showSection('goods',this)">Hàng hóa</button>
+        <button type="button" class="tab" onclick="showSection('history',this)">Lịch sử hóa đơn</button>
+        <button type="button" class="tab" onclick="showSection('settings',this)">Cài đặt</button>
+    </div>
+
+    <div id="lip" class="section active">
+        <div class="table-grid" id="lipTables"></div>
+    </div>
+
+    <div id="du" class="section">
+        <div class="table-grid" id="duTables"></div>
+    </div>
+
+    <div id="lo" class="section">
+        <div class="table-grid" id="loTables"></div>
+    </div>
+
+    <div id="goods" class="section">
+        <div class="panel">
+            <h2>➕ Thêm hàng hóa</h2>
+            <div class="form-grid">
+                <div>
+                    <label>Tên hàng hóa</label>
+                    <input id="newGoodName" placeholder="Ví dụ: Nước suối">
+                </div>
+                <div>
+                    <label>Giá bán (VNĐ)</label>
+                    <input id="newGoodPrice" type="number" placeholder="10000">
+                </div>
+                <div>
+                    <label>Số lượng tồn (không bắt buộc)</label>
+                    <input id="newGoodStock" type="number" placeholder="0">
+                </div>
+            </div>
+            <button class="btn-green" onclick="addGood()">Thêm hàng hóa</button>
+        </div>
+
+        <div class="panel">
+            <h2>📦 Danh sách hàng hóa</h2>
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tên hàng</th>
+                            <th>Giá bán</th>
+                            <th>Trạng thái</th>
+                            <th>Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody id="goodsList"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div id="history" class="section">
+        <div class="panel">
+            <h2>📊 Doanh thu theo ngày</h2>
+            <div class="table-scroll">
+                <table>
+                    <thead><tr><th>Ngày</th><th>Số hóa đơn</th><th>Doanh thu</th></tr></thead>
+                    <tbody id="dailyRevenueList"></tbody>
+                </table>
+            </div>
+        </div>
+        <div class="panel">
+            <h2>📜 Lịch sử thanh toán</h2>
+            <div class="action-row" style="align-items:center;gap:8px;flex-wrap:wrap">
+                <select id="historyFilter" onchange="renderHistory()" style="max-width:180px">
+                    <option value="all">Tất cả</option>
+                    <option value="today">Hôm nay</option>
+                    <option value="week">7 ngày gần đây</option>
+                    <option value="month">Tháng này</option>
+                    <option value="year">Năm nay</option>
+                </select>
+                <button type="button" class="btn-red" onclick="deleteAllHistory()">Xóa tất cả lịch sử</button>
+                <button type="button" class="btn-green" id="restoreHistoryBtn" onclick="restoreDeletedHistory()">Khôi phục lịch sử vừa xóa</button>
+            </div>
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Thời gian</th>
+                            <th>Bàn</th>
+                            <th>Thời lượng</th>
+                            <th>Tiền bàn</th>
+                            <th>Tiền hàng</th>
+                            <th>Món khách đã mua</th>
+                            <th>Tổng tiền</th>
+                            <th>Khách đưa</th>
+                            <th>Tiền thừa</th>
+                            <th>Xóa</th>
+                        </tr>
+                    </thead>
+                    <tbody id="historyList"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div id="settings" class="section">
+        <div class="panel">
+            <h2>⚙️ Cài đặt giá giờ chơi</h2>
+            <div class="form-grid">
+                <div>
+                    <label>Giá Bida Lip / giờ</label>
+                    <input id="priceLip" type="number">
+                </div>
+                <div>
+                    <label>Giá Bida Dù / giờ</label>
+                    <input id="priceDu" type="number">
+                </div>
+                <div>
+                    <label>Giá Bida Lỗ / giờ</label>
+                    <input id="priceLo" type="number">
+                </div>
+            </div>
+            <button class="btn-green" onclick="saveSettings()">Lưu giá giờ chơi</button>
+        </div>
+
+        <div class="panel">
+            <h2>💾 Dữ liệu</h2>
+            <p class="muted">Dữ liệu được tự động lưu trên trình duyệt của thiết bị.</p>
+            <button class="btn-blue" onclick="exportBackup()">Sao lưu dữ liệu</button>
+            <button class="btn-yellow" onclick="document.getElementById('backupFile').click()">Khôi phục dữ liệu</button>
+            <input type="file" id="backupFile" accept=".json" class="hidden" onchange="importBackup(event)">
+        </div>
+    </div>
+
+</div>
+
+<!-- MODAL CHI TIẾT BÀN -->
+<div class="modal-bg" id="tableModal">
+    <div class="modal">
+        <button class="close" onclick="closeModal()">Đóng</button>
+        <h2 id="modalTitle">Chi tiết bàn</h2>
+        <div id="modalContent"></div>
+        <div class="modal-actions" id="modalActions"></div>
+    </div>
+</div>
+
+<script>
+const KEY = "bida_30_clean_v1";
+
+function defaultData(){
+    return {
+        prices:{lip:40000,du:50000,lo:60000},
+        goods:[
+            {id:1,name:"Sting",price:12000,active:true},
+            {id:2,name:"Coca",price:12000,active:true},
+            {id:3,name:"Cà phê sữa",price:15000,active:true},
+            {id:4,name:"Bánh mì",price:20000,active:true}
+        ],
+        tables:Array.from({length:30},(_,i)=>({
+            id:i+1,
+            type:i<10?"lip":i<20?"du":"lo",
+            status:"empty",
+            start:null,
+            elapsed:0,
+            pauseAt:null,
+            orders:[]
+        })),
+        history:[],
+        deletedHistory:[]
+    };
+}
+
+let data;
+
+function loadData(){
+    const defaults=defaultData();
+    let old=null;
+    try{
+        const saved=window.localStorage ? window.localStorage.getItem(KEY) : null;
+        old=saved?JSON.parse(saved):null;
+        data={
+            prices:{...defaults.prices,...(old&&old.prices?old.prices:{})},
+            goods:Array.isArray(old&&old.goods)?old.goods:defaults.goods,
+            history:Array.isArray(old&&old.history)?old.history:[],
+            deletedHistory:Array.isArray(old&&old.deletedHistory)?old.deletedHistory:[],
+            tables:defaults.tables.map(base=>{
+                const previous=Array.isArray(old&&old.tables)
+                    ?old.tables.find(item=>Number(item.id)===base.id):null;
+                if(!previous)return base;
+                return {
+                    ...base,
+                    status:["empty","playing","paused"].includes(previous.status)?previous.status:"empty",
+                    start:previous.start??null,
+                    elapsed:Number(previous.elapsed)||0,
+                    pauseAt:previous.pauseAt??null,
+                    orders:Array.isArray(previous.orders)?previous.orders:[]
+                };
+            })
+        };
+    }catch(e){
+        data=defaults;
+        console.warn("Không đọc được dữ liệu lưu trên thiết bị; đang chạy bằng dữ liệu mới.",e);
+    }
+    save();
+}
+function save(){
+    try{
+        if(window.localStorage) window.localStorage.setItem(KEY,JSON.stringify(data));
+    }catch(e){
+        // Một số trình duyệt iOS chặn localStorage khi mở HTML trực tiếp từ ứng dụng Tệp.
+        // Vẫn cho phép giao diện hoạt động trong phiên hiện tại.
+        console.warn("Trình duyệt không cho phép lưu dữ liệu cục bộ.",e);
+    }
+}
+
+function money(n){
+    return Math.round(n||0).toLocaleString("vi-VN")+"đ";
+}
+
+function formatDuration(mins){
+    mins=Math.max(0,Math.floor(mins));
+    const h=Math.floor(mins/60);
+    const m=mins%60;
+    if(h===0)return m+" phút";
+    return h+" giờ "+m+" phút";
+}
+
+function elapsedMinutes(t){
+    let seconds=t.elapsed||0;
+
+    if(t.status==="playing" && t.start){
+        seconds+=(Date.now()-t.start)/1000;
+    }
+
+    return Math.floor(seconds/60);
+}
+
+function tableTypeName(type){
+    return type==="lip"?"Bida Lip":type==="du"?"Bida Dù":"Bida Lỗ";
+}
+
+function tablePrice(t){
+    return data.prices[t.type]||0;
+}
+
+function playCost(t){
+    return elapsedMinutes(t)*tablePrice(t)/60;
+}
+
+function goodsCost(t){
+    return t.orders.reduce((sum,o)=>sum+o.price*o.qty,0);
+}
+
+function totalCost(t){
+    return Math.round(playCost(t))+Math.round(goodsCost(t));
+}
+
+function getToday(){
+    const d=new Date();
+    return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+}
+
+function dateString(ts){
+    const d=new Date(ts);
+    return d.toLocaleString("vi-VN");
+}
+
+function renderAll(){
+    renderTables();
+    renderStats();
+    renderGoods();
+    renderHistory();
+    renderDailyRevenue();
+    renderSettings();
+}
+
+function renderTables(){
+    const groups={
+        lip:document.getElementById("lipTables"),
+        du:document.getElementById("duTables"),
+        lo:document.getElementById("loTables")
+    };
+
+    Object.values(groups).forEach(g=>g.innerHTML="");
+
+    data.tables.forEach(t=>{
+        const busy=t.status!=="empty";
+        const mins=elapsedMinutes(t);
+        const cost=busy?totalCost(t):0;
+
+        const orderText=t.orders.length
+            ?t.orders.map(o=>`${o.name} x${o.qty}`).join(", ")
+            :"Chưa gọi món";
+
+        const card=document.createElement("div");
+        card.className="table-card "+(t.status==="playing"?"playing":t.status==="paused"?"paused":"empty");
+
+        card.innerHTML=`
+            <div class="table-title">
+                <h3>Bàn ${t.id}</h3>
+                <span class="status ${t.status}">
+                    ${t.status==="playing"?"Đang chơi":t.status==="paused"?"Tạm dừng":"Bàn trống"}
+                </span>
+            </div>
+            <div class="muted" style="font-size:12px">${tableTypeName(t.type)}</div>
+            <div class="duration">⏱ ${busy?formatDuration(mins):"Chưa bắt đầu"}</div>
+            <div class="money-dino-row">
+                <div class="money">${busy?money(cost):money(0)}</div>
+                ${t.status==="playing"?`<div class="money-dino-track" aria-label="Khủng long đi bộ"><span class="money-dino-walker" aria-hidden="true">🦖</span></div>`:""}
+            </div>
+            <div class="order-list">🍹 ${orderText}</div>
+            <div class="card-buttons">
+                ${!busy
+                    ?`<button class="btn-green" onclick="startTable(${t.id})">Bắt đầu</button>`
+                    :`<button class="btn-blue" onclick="openTable(${t.id})">Chi tiết</button>`}
+                ${busy
+                    ?`<button class="btn-yellow" onclick="togglePause(${t.id})">${t.status==="paused"?"Tiếp tục":"Tạm dừng"}</button>`
+                    :`<button class="btn-gray" onclick="openTable(${t.id})">Chi tiết</button>`}
+                ${busy?`<div class="payment-action"><button class="btn-red" onclick="payment(${t.id})">Thanh toán</button></div>`:`<span class="card-button-placeholder" aria-hidden="true"></span>`}
+            </div>
+        `;
+
+        // Chỉ hiển thị bàn trong tab đúng loại; tab Tất cả đã được gỡ bỏ.
+        const group=groups[t.type];
+        if(group) group.appendChild(card);
+    });
+}
+
+function renderStats(){
+    const busy=data.tables.filter(t=>t.status!=="empty").length;
+    document.getElementById("occupiedCount").textContent=busy+"/30";
+    document.getElementById("emptyCount").textContent=30-busy;
+
+    ["lip","du","lo"].forEach(type=>{
+        const arr=data.tables.filter(t=>t.type===type);
+        const b=arr.filter(t=>t.status!=="empty").length;
+        document.getElementById(type+"Busy").textContent=b;
+        document.getElementById(type+"Free").textContent=10-b;
+        const typeBox=document.getElementById(type+"Busy").closest(".type-box");
+        if(typeBox)typeBox.classList.toggle("has-playing",b>0);
+    });
+
+    const today=data.history.filter(h=>h.date===getToday());
+    const revenue=today.reduce((s,h)=>s+h.total,0);
+
+    document.getElementById("todayRevenue").textContent=money(revenue);
+    document.getElementById("todayBills").textContent=today.length;
+
+    // Doanh thu theo kỳ, tính từ các hóa đơn đã thanh toán.
+    const now=new Date();
+    const todayDate=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+    const weekStart=new Date(todayDate);
+    weekStart.setDate(weekStart.getDate()-6);
+    const monthStart=new Date(now.getFullYear(),now.getMonth(),1);
+    const yearStart=new Date(now.getFullYear(),0,1);
+    const periodTotals={week:0,month:0,year:0};
+    data.history.forEach(h=>{
+        const d=new Date((h.date||"")+"T00:00:00");
+        if(Number.isNaN(d.getTime()))return;
+        const amount=Number(h.total)||0;
+        if(d>=weekStart && d<=todayDate)periodTotals.week+=amount;
+        if(d>=monthStart && d<=todayDate)periodTotals.month+=amount;
+        if(d>=yearStart && d<=todayDate)periodTotals.year+=amount;
+    });
+    document.getElementById("weekRevenue").textContent=money(periodTotals.week);
+    document.getElementById("monthRevenue").textContent=money(periodTotals.month);
+    document.getElementById("yearRevenue").textContent=money(periodTotals.year);
+}
+
+function startTable(id){
+    const t=data.tables.find(x=>x.id===id);
+    if(!t||t.status!=="empty")return;
+
+    t.status="playing";
+    t.start=Date.now();
+    t.elapsed=0;
+    t.pauseAt=null;
+    t.orders=[];
+
+    save();
+    renderAll();
+}
+
+function togglePause(id){
+    const t=data.tables.find(x=>x.id===id);
+    if(!t||t.status==="empty")return;
+
+    if(t.status==="playing"){
+        t.elapsed+=(Date.now()-t.start)/1000;
+        t.status="paused";
+        t.pauseAt=Date.now();
+        t.start=null;
+    }else{
+        t.status="playing";
+        t.start=Date.now();
+        t.pauseAt=null;
+    }
+
+    save();
+    renderAll();
+}
+
+function openTable(id){
+    const t=data.tables.find(x=>x.id===id);
+    if(!t)return;
+
+    document.getElementById("modalTitle").textContent="Bàn "+id+" - "+tableTypeName(t.type);
+
+    let orderHTML=t.orders.length
+        ?t.orders.map((o,i)=>`
+            <div style="padding:7px 0;border-bottom:1px solid #34465e">
+                ${o.name} x ${o.qty} — ${money(o.price*o.qty)}
+                <button class="btn-red btn-small" onclick="removeOrder(${id},${i})">Xóa</button>
+            </div>
+        `).join("")
+        :"<p class='muted'>Khách chưa gọi món.</p>";
+
+    document.getElementById("modalContent").innerHTML=`
+        <p>Trạng thái: <b>${t.status==="playing"?"Đang chơi":t.status==="paused"?"Tạm dừng":"Bàn trống"}</b></p>
+        <p>Thời gian chơi: <b>${formatDuration(elapsedMinutes(t))}</b></p>
+        <p>Giá giờ: <b>${money(tablePrice(t))}/giờ</b></p>
+        <p>Tiền bàn tạm tính: <b class="green">${money(playCost(t))}</b></p>
+        <hr style="border-color:#34465e">
+        <h3>🍹 Món khách đã gọi</h3>
+        ${orderHTML}
+        <p>Tiền hàng: <b>${money(goodsCost(t))}</b></p>
+        <p class="total">Tổng tạm tính: ${money(totalCost(t))}</p>
+        ${t.status!=="empty"?`
+            <h3>Gọi thêm món</h3>
+            <select id="orderGood">
+                ${data.goods.filter(g=>g.active).map(g=>`
+                    <option value="${g.id}">${g.name} - ${money(g.price)}</option>
+                `).join("")}
+            </select>
+            <label>Số lượng</label>
+            <input type="number" id="orderQty" value="1" min="1">
+            <button class="btn-green" onclick="addOrder(${id})">Thêm món</button>
+        `:""}
+    `;
+
+    let actions="";
+
+    if(t.status==="empty"){
+        actions=`<button class="btn-green" onclick="startTable(${id});closeModal()">Bắt đầu chơi</button>`;
+    }else{
+        actions=`
+            <button class="btn-yellow" onclick="togglePause(${id});openTable(${id})">
+                ${t.status==="playing"?"Tạm dừng":"Tiếp tục"}
+            </button>
+            <button class="btn-blue" onclick="editStartTime(${id})">Chỉnh giờ bắt đầu</button>
+            <button class="btn-blue" onclick="transferTable(${id})">Chuyển bàn</button>
+            <button class="btn-green" onclick="payment(${id})">Thanh toán</button>
+        `;
+    }
+    actions += `<button class="btn-red" onclick="closeModal()">Hủy</button>`;
+
+    document.getElementById("modalActions").innerHTML=actions;
+    document.getElementById("tableModal").style.display="flex";
+}
+
+function closeModal(){
+    document.getElementById("tableModal").style.display="none";
+}
+
+function addOrder(id){
+    const t=data.tables.find(x=>x.id===id);
+    const goodId=Number(document.getElementById("orderGood").value);
+    const qty=Math.max(1,Number(document.getElementById("orderQty").value)||1);
+    const g=data.goods.find(x=>x.id===goodId);
+
+    if(!g)return;
+
+    const old=t.orders.find(o=>o.goodId===goodId);
+
+    if(old){
+        old.qty+=qty;
+    }else{
+        t.orders.push({
+            goodId:g.id,
+            name:g.name,
+            price:g.price,
+            qty
+        });
+    }
+
+    save();
+    renderAll();
+    openTable(id);
+}
+
+function removeOrder(id,index){
+    const t=data.tables.find(x=>x.id===id);
+    if(!confirm("Bạn muốn xóa món này khỏi bàn?"))return;
+
+    t.orders.splice(index,1);
+    save();
+    renderAll();
+    openTable(id);
+}
+
+function editStartTime(id){
+    const t=data.tables.find(x=>x.id===id);
+    const current=new Date(Date.now()-(elapsedMinutes(t)*60000));
+    const value=String(current.getHours()).padStart(2,"0")+":"+String(current.getMinutes()).padStart(2,"0");
+
+    const input=prompt("Nhập giờ bắt đầu theo dạng HH:MM",value);
+    if(!input)return;
+
+    const match=input.match(/^([0-1]\d|2[0-3]):([0-5]\d)$/);
+    if(!match){
+        alert("Giờ không hợp lệ.");
+        return;
+    }
+
+    const now=new Date();
+    const start=new Date(now);
+    start.setHours(Number(match[1]),Number(match[2]),0,0);
+
+    if(start>now)start.setDate(start.getDate()-1);
+
+    t.elapsed=0;
+    t.start=start.getTime();
+
+    if(t.status==="paused"){
+        t.elapsed=(Date.now()-t.start)/1000;
+        t.start=null;
+    }
+
+    save();
+    renderAll();
+    openTable(id);
+}
+
+function transferTable(id){
+    const t=data.tables.find(x=>x.id===id);
+    const targetId=Number(prompt("Nhập số bàn muốn chuyển đến (1-30):"));
+
+    if(!targetId||targetId<1||targetId>30||targetId===id)return;
+
+    const target=data.tables.find(x=>x.id===targetId);
+
+    if(target.status!=="empty"){
+        alert("Bàn đích đang có khách.");
+        return;
+    }
+
+    target.status=t.status;
+    target.start=t.start;
+    target.elapsed=t.elapsed;
+    target.pauseAt=t.pauseAt;
+    target.orders=t.orders;
+
+    t.status="empty";
+    t.start=null;
+    t.elapsed=0;
+    t.pauseAt=null;
+    t.orders=[];
+
+    save();
+    closeModal();
+    renderAll();
+    alert("Đã chuyển sang bàn "+targetId);
+}
+
+function payment(id){
+    const t=data.tables.find(x=>x.id===id);
+    if(!t || t.status==="empty")return;
+
+    // Mở màn hình kiểm tra hóa đơn trước khi ghi nhận thanh toán.
+    const mins=elapsedMinutes(t);
+    const tableMoney=Math.round(playCost(t));
+    const goodsMoney=Math.round(goodsCost(t));
+    const total=Math.round(tableMoney+goodsMoney);
+    const orderHTML=t.orders.length
+        ?t.orders.map(o=>`<tr><td>${o.name}</td><td style="text-align:center">${o.qty}</td><td style="text-align:right">${money(o.price)}</td><td style="text-align:right">${money(o.price*o.qty)}</td></tr>`).join("")
+        :`<tr><td colspan="4" class="muted" style="text-align:center">Khách chưa gọi món</td></tr>`;
+
+    document.getElementById("modalTitle").textContent="Kiểm tra thanh toán - Bàn "+id;
+    document.getElementById("modalContent").innerHTML=`
+        <p>Loại bàn: <b>${tableTypeName(t.type)}</b></p>
+        <p>Trạng thái: <b>${t.status==="playing"?"Đang chơi":"Đang tạm dừng"}</b></p>
+        <p>Thời gian chơi: <b>${formatDuration(mins)}</b></p>
+        <p>Đơn giá: <b>${money(tablePrice(t))}/giờ</b></p>
+        <p>Tiền bàn: <b>${money(tableMoney)}</b></p>
+        <hr style="border-color:#34465e">
+        <h3>🍹 Danh sách món khách đã mua</h3>
+        <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse">
+          <thead><tr><th style="text-align:left">Món hàng</th><th>Số lượng</th><th style="text-align:right">Đơn giá</th><th style="text-align:right">Thành tiền</th></tr></thead>
+          <tbody>${orderHTML}</tbody>
+        </table></div>
+        <p>Tiền hàng: <b>${money(goodsMoney)}</b></p>
+        <p class="total">TỔNG THANH TOÁN: ${money(total)}</p>
+        <div style="margin:14px 0;padding:12px;border:1px solid #34465e;border-radius:10px">
+          <label for="customerPaid"><b>💵 Tiền khách đưa</b></label>
+          <input id="customerPaid" type="number" min="0" step="1000" value="${total}" oninput="updateChange(${total})" style="width:100%;box-sizing:border-box;font-size:20px;margin-top:6px">
+          <p style="margin:10px 0 0">Tiền thối lại: <b id="changeDue" class="green">${money(0)}</b></p>
+        </div>
+        <p class="muted">Bàn vẫn đang hoạt động. Chỉ kết thúc lượt chơi khi nhấn “Xác nhận thanh toán”.</p>
+    `;
+    document.getElementById("modalActions").innerHTML=`
+        <button class="btn-green" onclick="confirmPayment(${id})">Xác nhận thanh toán</button>
+        <button class="btn-yellow" onclick="continuePlaying(${id})">Tiếp tục chơi</button>
+    `;
+    document.getElementById("tableModal").style.display="flex";
+}
+
+function updateChange(total){
+    const input=document.getElementById("customerPaid");
+    const output=document.getElementById("changeDue");
+    if(!input || !output)return;
+    const paid=Math.max(0,Number(input.value)||0);
+    const difference=paid-total;
+    output.textContent=difference>=0?money(difference):"Còn thiếu: "+money(Math.abs(difference));
+}
+
+function continuePlaying(id){
+    // Không thay đổi thời gian, trạng thái hoặc món đã gọi.
+    closeModal();
+    renderAll();
+}
+
+function cancelPayment(id){
+    // Hủy màn hình thanh toán và quay lại phần chi tiết bàn.
+    openTable(id);
+}
+
+function confirmPayment(id){
+    const t=data.tables.find(x=>x.id===id);
+    if(!t || t.status==="empty")return;
+
+    const mins=elapsedMinutes(t);
+    const tableMoney=Math.round(playCost(t));
+    const goodsMoney=Math.round(goodsCost(t));
+    const total=Math.round(tableMoney+goodsMoney);
+    const paidInput=document.getElementById("customerPaid");
+    const customerPaid=paidInput?Math.max(0,Number(paidInput.value)||0):total;
+    if(customerPaid<total){
+        alert("Tiền khách đưa chưa đủ. Vui lòng kiểm tra lại.");
+        return;
+    }
+    const change=customerPaid-total;
+    const now=Date.now();
+
+    data.history.unshift({
+        id:String(now)+Math.random().toString(16).slice(2),
+        ts:now,
+        date:getToday(),
+        table:id,
+        type:t.type,
+        duration:mins,
+        tableMoney,
+        goodsMoney,
+        total,
+        customerPaid,
+        change,
+        orders:JSON.parse(JSON.stringify(t.orders))
+    });
+
+    t.status="empty";
+    t.start=null;
+    t.elapsed=0;
+    t.pauseAt=null;
+    t.orders=[];
+
+    save();
+    closeModal();
+    renderAll();
+    alert("Thanh toán thành công!\nTổng tiền: "+money(total)+"\nKhách đưa: "+money(customerPaid)+"\nTiền thối lại: "+money(change));
+}
+
+function addGood(){
+    const name=document.getElementById("newGoodName").value.trim();
+    const price=Number(document.getElementById("newGoodPrice").value);
+
+    if(!name||price<0||!Number.isFinite(price)){
+        alert("Vui lòng nhập tên và giá hợp lệ.");
+        return;
+    }
+
+    data.goods.push({
+        id:Date.now(),
+        name,
+        price,
+        stock:Number(document.getElementById("newGoodStock").value)||0,
+        active:true
+    });
+
+    document.getElementById("newGoodName").value="";
+    document.getElementById("newGoodPrice").value="";
+    document.getElementById("newGoodStock").value="";
+
+    save();
+    renderGoods();
+}
+
+function renderGoods(){
+    const list=document.getElementById("goodsList");
+    list.innerHTML="";
+
+    data.goods.forEach(g=>{
+        const tr=document.createElement("tr");
+        tr.innerHTML=`
+            <td>${g.name}</td>
+            <td>${money(g.price)}</td>
+            <td>${g.active?"Đang bán":"Ngừng bán"}</td>
+            <td>
+                <div class="action-row">
+                    <button class="btn-blue btn-small" onclick="editGood(${g.id})">Sửa</button>
+                    <button class="btn-yellow btn-small" onclick="toggleGood(${g.id})">
+                        ${g.active?"Ngừng bán":"Bán lại"}
+                    </button>
+                    <button class="btn-red btn-small" onclick="deleteGood(${g.id})">Xóa</button>
+                </div>
+            </td>
+        `;
+        list.appendChild(tr);
+    });
+}
+
+function editGood(id){
+    const g=data.goods.find(x=>x.id===id);
+    const name=prompt("Tên hàng hóa:",g.name);
+    if(name===null)return;
+
+    const price=Number(prompt("Giá bán:",g.price));
+    if(!name.trim()||!Number.isFinite(price)||price<0){
+        alert("Thông tin không hợp lệ.");
+        return;
+    }
+
+    g.name=name.trim();
+    g.price=price;
+
+    save();
+    renderGoods();
+}
+
+function toggleGood(id){
+    const g=data.goods.find(x=>x.id===id);
+    g.active=!g.active;
+    save();
+    renderGoods();
+}
+
+function deleteGood(id){
+    if(!confirm("Xóa hàng hóa này?"))return;
+
+    data.goods=data.goods.filter(g=>g.id!==id);
+    save();
+    renderGoods();
+}
+
+function renderDailyRevenue(){
+    const list=document.getElementById("dailyRevenueList");
+    if(!list)return;
+    const totals=new Map();
+    data.history.forEach(h=>{
+        const day=h.date || new Date(h.ts).getFullYear()+"-"+String(new Date(h.ts).getMonth()+1).padStart(2,"0")+"-"+String(new Date(h.ts).getDate()).padStart(2,"0");
+        const current=totals.get(day)||{count:0,total:0};
+        current.count+=1;
+        current.total+=Number(h.total)||0;
+        totals.set(day,current);
+    });
+    const days=[...totals.keys()].sort((a,b)=>b.localeCompare(a));
+    list.innerHTML=days.length?days.map(day=>{
+        const v=totals.get(day);
+        const parts=day.split("-");
+        return `<tr><td>${parts[2]}/${parts[1]}/${parts[0]}</td><td>${v.count}</td><td><b class="green">${money(v.total)}</b></td></tr>`;
+    }).join(""):`<tr><td colspan="3">Chưa có doanh thu được ghi nhận.</td></tr>`;
+}
+
+function historyOrderText(orders){
+    if(!Array.isArray(orders)||orders.length===0)return "—";
+    return orders.map(o=>{
+        const name=String(o.name||"Hàng hóa");
+        const qty=Math.max(0,Number(o.qty)||0);
+        const price=Math.max(0,Number(o.price)||0);
+        return `${name} × ${qty} (${money(price*qty)})`;
+    }).join("<br>");
+}
+
+function renderHistory(){
+    renderDailyRevenue();
+    const list=document.getElementById("historyList");
+    if(!list)return;
+
+    const filter=document.getElementById("historyFilter").value;
+    const now=new Date();
+
+    const records=data.history.filter(h=>{
+        const d=new Date(h.ts);
+
+        if(filter==="today")return h.date===getToday();
+        if(filter==="week")return now-d<=7*86400000;
+        if(filter==="month")return d.getMonth()===now.getMonth()&&d.getFullYear()===now.getFullYear();
+        if(filter==="year")return d.getFullYear()===now.getFullYear();
+
+        return true;
+    });
+
+    list.innerHTML="";
+
+    records.forEach(h=>{
+        const tr=document.createElement("tr");
+        tr.innerHTML=`
+            <td>${dateString(h.ts)}</td>
+            <td>Bàn ${h.table}</td>
+            <td>${formatDuration(h.duration)}</td>
+            <td>${money(h.tableMoney)}</td>
+            <td>${money(h.goodsMoney)}</td>
+            <td>${historyOrderText(h.orders)}</td>
+            <td><b class="green">${money(h.total)}</b></td>
+            <td>${money(h.customerPaid ?? h.total)}</td>
+            <td>${money(h.change ?? Math.max(0,(h.customerPaid ?? h.total)-h.total))}</td>
+            <td><button class="btn-red btn-small" onclick="deleteHistory('${h.id}')">Xóa</button></td>
+        `;
+        list.appendChild(tr);
+    });
+
+    if(records.length===0){
+        list.innerHTML="<tr><td colspan='10'>Chưa có hóa đơn.</td></tr>";
+    }
+    const restoreBtn=document.getElementById("restoreHistoryBtn");
+    if(restoreBtn)restoreBtn.disabled=!Array.isArray(data.deletedHistory)||data.deletedHistory.length===0;
+}
+
+function deleteAllHistory(){
+    if(!Array.isArray(data.history)||data.history.length===0){
+        alert("Hiện không có lịch sử thanh toán để xóa.");
+        return;
+    }
+    if(!confirm(`Bạn chắc chắn muốn xóa toàn bộ ${data.history.length} hóa đơn? Có thể dùng nút Khôi phục để lấy lại ngay.`))return;
+    data.deletedHistory=data.history.map(h=>({...h}));
+    data.history=[];
+    save();
+    renderAll();
+    alert("Đã xóa tất cả lịch sử. Bạn có thể nhấn Khôi phục lịch sử vừa xóa để lấy lại.");
+}
+
+function restoreDeletedHistory(){
+    if(!Array.isArray(data.deletedHistory)||data.deletedHistory.length===0){
+        alert("Không có lịch sử vừa xóa để khôi phục.");
+        return;
+    }
+    const existing=new Set(data.history.map(h=>String(h.id)));
+    const restored=data.deletedHistory.filter(h=>!existing.has(String(h.id)));
+    data.history=[...restored,...data.history];
+    data.deletedHistory=[];
+    save();
+    renderAll();
+    alert(`Đã khôi phục ${restored.length} hóa đơn.`);
+}
+
+function deleteHistory(id){
+    if(!confirm("Bạn chắc chắn muốn xóa hóa đơn này?"))return;
+
+    const removed=data.history.find(h=>String(h.id)===String(id));
+    if(removed)data.deletedHistory=[{...removed}];
+    data.history=data.history.filter(h=>String(h.id)!==String(id));
+    save();
+    renderAll();
+}
+
+function saveSettings(){
+    data.prices.lip=Math.max(0,Number(document.getElementById("priceLip").value)||0);
+    data.prices.du=Math.max(0,Number(document.getElementById("priceDu").value)||0);
+    data.prices.lo=Math.max(0,Number(document.getElementById("priceLo").value)||0);
+
+    save();
+    renderAll();
+    alert("Đã lưu giá giờ chơi.");
+}
+
+function renderSettings(){
+    document.getElementById("priceLip").value=data.prices.lip;
+    document.getElementById("priceDu").value=data.prices.du;
+    document.getElementById("priceLo").value=data.prices.lo;
+}
+
+function showSection(id,button){
+    const target=document.getElementById(id);
+    if(!target){
+        console.error("Không tìm thấy khu vực:",id);
+        return;
+    }
+    document.querySelectorAll(".section").forEach(s=>s.classList.remove("active"));
+    document.querySelectorAll(".tab").forEach(b=>b.classList.remove("active"));
+    target.classList.add("active");
+    if(button)button.classList.add("active");
+    if(id==="history")renderHistory();
+    if(id==="goods")renderGoods();
+}
+
+async function exportBackup(){
+    try{
+        const json=JSON.stringify(data,null,2);
+        const blob=new Blob([json],{type:"application/json"});
+        const now=new Date();
+        const stamp=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0")+"-"+String(now.getDate()).padStart(2,"0")+"_"+String(now.getHours()).padStart(2,"0")+"-"+String(now.getMinutes()).padStart(2,"0");
+        const filename="Sao_luu_Bida_"+stamp+".json";
+
+        // Trình duyệt hỗ trợ sẽ mở hộp thoại để người dùng tự chọn thư mục/tên tệp.
+        if(window.showSaveFilePicker){
+            const handle=await window.showSaveFilePicker({
+                suggestedName:filename,
+                types:[{description:"Tệp sao lưu dữ liệu Bida",accept:{"application/json":[".json"]}}]
+            });
+            const writable=await handle.createWritable();
+            await writable.write(blob);
+            await writable.close();
+            alert("Đã sao lưu dữ liệu thành công.");
+            return;
+        }
+
+        // Trình duyệt chưa hỗ trợ hộp thoại chọn thư mục: dùng tải xuống của thiết bị.
+        const url=URL.createObjectURL(blob);
+        const a=document.createElement("a");
+        a.href=url;
+        a.download=filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(()=>URL.revokeObjectURL(url),1500);
+        alert("Đã tạo tệp sao lưu. Hãy chọn Lưu vào Tệp/Files hoặc thư mục tải xuống khi thiết bị hỏi.");
+    }catch(error){
+        if(error && error.name==="AbortError") return;
+        console.error("Sao lưu thất bại:",error);
+        alert("Không thể sao lưu dữ liệu. Vui lòng thử lại hoặc kiểm tra quyền tải tệp của trình duyệt.");
+    }
+}
+
+function importBackup(event){
+    const file=event.target.files[0];
+    if(!file)return;
+
+    const reader=new FileReader();
+
+    reader.onload=()=>{
+        try{
+            const imported=JSON.parse(reader.result);
+
+            if(!imported.tables||!imported.goods||!imported.history){
+                throw new Error("Sai cấu trúc");
+            }
+
+            if(!confirm("Khôi phục dữ liệu sẽ thay thế dữ liệu hiện tại. Tiếp tục?"))return;
+
+            data=imported;
+            save();
+            renderAll();
+            alert("Khôi phục dữ liệu thành công.");
+        }catch(e){
+            alert("Tệp sao lưu không hợp lệ.");
+        }
+    };
+
+    reader.readAsText(file);
+}
+
+function updateClock(){
+    document.getElementById("clock").textContent=
+        new Date().toLocaleString("vi-VN");
+}
+
+loadData();
+renderAll();
+showSection("lip",document.querySelector(".tab"));
+updateClock();
+
+setInterval(()=>{
+    updateClock();
+    renderTables();
+    renderStats();
+},1000);
+</script>
+
+</body>
+</html>
